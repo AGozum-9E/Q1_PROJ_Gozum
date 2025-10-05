@@ -1,0 +1,29 @@
+body {
+    text-align: center;
+}
+.container {
+    background-color: whitesmoke;
+    padding: 15px;
+    border-radius: 5px;
+    }
+
+    
+
+    table {
+    font-family: 'Times New Roman', Times, serif;
+    border-collapse: collapse;
+    width: 100%;
+    }
+
+    h1 {
+	
+	color: white;
+	text-align: center;
+	font-family:times new roman;
+	font-size: 3em;
+	text-shadow: 2px 2px gray;
+	background-color: black;
+	border-radius: 9px;
+}
+
+
